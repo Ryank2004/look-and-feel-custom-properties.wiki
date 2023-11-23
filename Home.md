@@ -16,3 +16,17 @@ In de CSS maak ik gebruik van :root om het kleuren thema van onze living stylegu
     --secundaireKleur: #0a3250;
   }
 
+Dit gebruik je als volgt in je code:
+
+```html
+  .site-nav-grid {
+    font-family: "AvantGardeGothicMedium";
+    background-color: var(--secundaireKleur); /* hier is root van toepassing */
+    color: var(--primaireKleur);
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
