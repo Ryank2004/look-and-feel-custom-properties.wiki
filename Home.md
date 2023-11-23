@@ -15,8 +15,8 @@ In de CSS maak ik gebruik van :root om het kleuren thema van onze living stylegu
     --hoverKleur: #46aa64;
     --secundaireKleur: #0a3250;
   }
-
-Dit gebruik je als volgt in je code:
+```
+Ik geef de kleuren niet de naam van de kleur zelf. Als je dit later naar een andere kleur veranderd en over nog de oude naam staat is dat erg lelijk en verwarrend. Dit gebruik je als volgt in je code:
 
 ```html
   .site-nav-grid {
@@ -29,4 +29,6 @@ Dit gebruik je als volgt in je code:
     align-items: center;
     
 }
+```
+
 
