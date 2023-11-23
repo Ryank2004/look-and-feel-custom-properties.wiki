@@ -15,5 +15,4 @@ In de CSS maak ik gebruik van :root om het kleuren thema van onze living stylegu
     --hoverKleur: #46aa64;
     --secundaireKleur: #0a3250;
   }
-```
 
